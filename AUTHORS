@@ -1,0 +1,7 @@
+Original matching-engine implementations and design:
+
+- David Zhu <david@dzhy.dev>
+- William Wang <wangwiza@users.noreply.github.com>
+
+This repository reorganises those implementations into a comparative
+shared-memory locking versus message-passing benchmark project.

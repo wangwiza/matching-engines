@@ -1,0 +1,8 @@
+/build/
+*.o
+*.d
+*.out
+.DS_Store
+__pycache__/
+*.pyc
+/bench/results/tmp/
