@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cpp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Normal and sanitizer tests
+        run: make -C engines/cpp test test-sanitize
+      - name: Thread sanitizer tests
+        run: |
+          sudo sysctl -w vm.mmap_rnd_bits=28 || true
+          make -C engines/cpp test-tsan
+
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: engines/go/go.mod
+      - name: Go tests and race detector
+        working-directory: engines/go
+        run: |
+          go test ./...
+          go test -race ./...
+
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: engines/go/go.mod
+      - name: Build engines and benchmark tools
+        run: make build
+      - name: Conformance tests
+        run: python3 tests/conformance_test.py
+      - name: Protocol socket tests
+        run: python3 tests/protocol_test.py build/cpp-engine build/go-engine
+      - name: Benchmark harness smoke tests
+        run: python3 tests/benchmark_test.py
+      - name: Benchmark smoke matrix and analysis
+        run: |
+          cpus=$(nproc)
+          server_last=$((cpus / 2 - 1))
+          client_first=$((cpus / 2))
+          make smoke SERVER_CPUS="0-${server_last}" CLIENT_CPUS="${client_first}-$((cpus - 1))"

@@ -2,6 +2,8 @@ ROOT := $(CURDIR)
 BUILD := $(ROOT)/build
 CXX ?= g++
 CXXFLAGS ?= -std=c++20 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread
+SERVER_CPUS ?= 0-7
+CLIENT_CPUS ?= 8-11
 
 .PHONY: all build cpp go bench-binaries test test-cpp test-go test-conformance \
         test-protocol test-benchmark smoke publish clean
@@ -50,12 +52,13 @@ test-benchmark: build
 
 smoke: build
 	python3 bench/run.py --results-dir bench/results/tmp/smoke \
+		--server-cpus $(SERVER_CPUS) --client-cpus $(CLIENT_CPUS) \
 		--clients 1,2 --trials 2 --noop-trials 1 --core-trials 1 \
 		--ops 2000 --warmup 200 --core-ops 20000
 	python3 bench/analyze.py --results-dir bench/results/tmp/smoke
 
 publish: build
-	python3 bench/run.py
+	python3 bench/run.py --server-cpus $(SERVER_CPUS) --client-cpus $(CLIENT_CPUS)
 	python3 bench/analyze.py
 
 clean:
