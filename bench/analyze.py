@@ -415,6 +415,8 @@ def build_network_svg(
     panel_width = (width - margin_left - 26 - gap_x) / 2.0
     panel_height = (height - margin_top - 42 - gap_y) / 2.0
 
+    noop_rows = [row for row in rows if row["workload"] == "noop"]
+
     for row_index, workload in enumerate(("hot", "fanout")):
         y0 = margin_top + row_index * (panel_height + gap_y)
         label = WORKLOAD_LABELS[workload]
@@ -430,7 +432,7 @@ def build_network_svg(
         )
         workload_rows = [
             row for row in rows if row["workload"] == workload
-        ]
+        ] + noop_rows
         draw_panel(
             parts,
             x0=margin_left,

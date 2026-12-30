@@ -1,0 +1,13 @@
+{
+  "accepted_new_orders": 239651,
+  "core_cpu": "8",
+  "elapsed_ns": 30139997,
+  "engine": "cpp",
+  "ns_per_op": 100.467,
+  "ops_per_s": 9953551.09,
+  "seed": 20261230,
+  "symbols": 16,
+  "trace_ops": 300000,
+  "trial": 3,
+  "workload": "fanout"
+}

@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="790" viewBox="0 0 1180 790" role="img">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="32.0" y="30.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#1f2328">Matching engine benchmark: request send to ACK</text>
+<text x="32.0" y="49.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#57606a">medians across trials; server CPUs 0-7, driver CPUs 8-11; seed 20261230; commit 8c0175028e4f</text>
+<line x1="780" y1="24" x2="808" y2="24" stroke="#1f5fa8" stroke-width="2.6"/>
+<circle cx="794.0" cy="24.0" r="3.4" fill="#1f5fa8" stroke="white" stroke-width="1"/>
+<text x="814.0" y="28.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#1f2328">C++</text>
+<line x1="902" y1="24" x2="930" y2="24" stroke="#d2691e" stroke-width="2.6"/>
+<rect x="912.6" y="20.6" width="6.8" height="6.8" fill="#d2691e" stroke="white" stroke-width="1"/>
+<text x="936.0" y="28.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#1f2328">Go</text>
+<line x1="1024" y1="24" x2="1052" y2="24" stroke="#70757a" stroke-width="2.6" stroke-dasharray="6 4"/>
+<path d="M 1038.0 19.8 L 1042.2 24.0 L 1038.0 28.2 L 1033.8 24.0 Z" fill="#70757a" stroke="white" stroke-width="1"/>
+<text x="1058.0" y="28.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#1f2328">No-op floor</text>
+<text x="120.0" y="84.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#30363d">Workload: hot (1 symbol)</text>
+<text x="62.0" y="108.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#1f2328">Throughput (ops/s)</text>
+<line x1="120.0" y1="347.0" x2="556.0" y2="347.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="351.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">0</text>
+<line x1="120.0" y1="302.0" x2="556.0" y2="302.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="306.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">200k</text>
+<line x1="120.0" y1="257.0" x2="556.0" y2="257.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="261.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">400k</text>
+<line x1="120.0" y1="212.0" x2="556.0" y2="212.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="216.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">600k</text>
+<line x1="120.0" y1="167.0" x2="556.0" y2="167.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="171.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">800k</text>
+<line x1="120.0" y1="122.0" x2="556.0" y2="122.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="126.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">1M</text>
+<line x1="120.0" y1="122.0" x2="120.0" y2="347.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="120.0" y1="347.0" x2="556.0" y2="347.0" stroke="#8c959f" stroke-width="1"/>
+<text x="120.0" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">1</text>
+<text x="182.3" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">2</text>
+<text x="244.6" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">3</text>
+<text x="306.9" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">4</text>
+<text x="369.1" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">5</text>
+<text x="431.4" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">6</text>
+<text x="493.7" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">7</text>
+<text x="556.0" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">8</text>
+<text x="338.0" y="383.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">clients</text>
+<path d="M 120.0 327.2 L 182.3 309.4 L 244.6 291.7 L 306.9 266.7 L 369.1 258.3 L 431.4 241.9 L 493.7 234.6 L 556.0 227.8" fill="none" stroke="#70757a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<g><title>No-op floor clients=88.1k</title><path d="M 120.0 322.2 L 125.0 327.2 L 120.0 332.2 L 115.0 327.2 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=167.1k</title><path d="M 182.3 304.4 L 187.3 309.4 L 182.3 314.4 L 177.3 309.4 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=245.7k</title><path d="M 244.6 286.7 L 249.6 291.7 L 244.6 296.7 L 239.6 291.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=356.8k</title><path d="M 306.9 261.7 L 311.9 266.7 L 306.9 271.7 L 301.9 266.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=394.4k</title><path d="M 369.1 253.3 L 374.1 258.3 L 369.1 263.3 L 364.1 258.3 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=467.2k</title><path d="M 431.4 236.9 L 436.4 241.9 L 431.4 246.9 L 426.4 241.9 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=499.4k</title><path d="M 493.7 229.6 L 498.7 234.6 L 493.7 239.6 L 488.7 234.6 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=529.8k</title><path d="M 556.0 222.8 L 561.0 227.8 L 556.0 232.8 L 551.0 227.8 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<path d="M 120.0 327.2 L 182.3 311.6 L 244.6 284.8 L 306.9 273.9 L 369.1 267.9 L 431.4 260.0 L 493.7 255.5 L 556.0 244.8" fill="none" stroke="#1f5fa8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>C++ clients=87.9k</title><circle cx="120.0" cy="327.2" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=157.2k</title><circle cx="182.3" cy="311.6" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=276.3k</title><circle cx="244.6" cy="284.8" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=325.0k</title><circle cx="306.9" cy="273.9" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=351.6k</title><circle cx="369.1" cy="267.9" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=386.7k</title><circle cx="431.4" cy="260.0" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=406.8k</title><circle cx="493.7" cy="255.5" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=454.3k</title><circle cx="556.0" cy="244.8" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<path d="M 120.0 334.2 L 182.3 319.0 L 244.6 316.5 L 306.9 310.8 L 369.1 307.1 L 431.4 302.6 L 493.7 298.9 L 556.0 295.2" fill="none" stroke="#d2691e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>Go clients=57.1k</title><rect x="115.8" y="330.0" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=124.5k</title><rect x="178.1" y="314.8" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=135.5k</title><rect x="240.4" y="312.3" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=160.8k</title><rect x="302.7" y="306.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=177.3k</title><rect x="364.9" y="302.9" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=197.5k</title><rect x="427.2" y="298.4" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=213.6k</title><rect x="489.5" y="294.7" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=230.2k</title><rect x="551.8" y="291.0" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<text x="646.0" y="108.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#1f2328">p99 latency (µs)</text>
+<line x1="704.0" y1="347.0" x2="1140.0" y2="347.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="351.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">0</text>
+<line x1="704.0" y1="302.0" x2="1140.0" y2="302.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="306.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">20</text>
+<line x1="704.0" y1="257.0" x2="1140.0" y2="257.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="261.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">40</text>
+<line x1="704.0" y1="212.0" x2="1140.0" y2="212.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="216.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">60</text>
+<line x1="704.0" y1="167.0" x2="1140.0" y2="167.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="171.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">80</text>
+<line x1="704.0" y1="122.0" x2="1140.0" y2="122.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="126.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">100</text>
+<line x1="704.0" y1="122.0" x2="704.0" y2="347.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="704.0" y1="347.0" x2="1140.0" y2="347.0" stroke="#8c959f" stroke-width="1"/>
+<text x="704.0" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">1</text>
+<text x="766.3" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">2</text>
+<text x="828.6" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">3</text>
+<text x="890.9" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">4</text>
+<text x="953.1" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">5</text>
+<text x="1015.4" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">6</text>
+<text x="1077.7" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">7</text>
+<text x="1140.0" y="365.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">8</text>
+<text x="922.0" y="383.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">clients</text>
+<path d="M 704.0 312.7 L 766.3 313.3 L 828.6 309.8 L 890.9 303.9 L 953.1 297.4 L 1015.4 291.7 L 1077.7 293.1 L 1140.0 278.1" fill="none" stroke="#70757a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<g><title>No-op floor clients=15238.00</title><path d="M 704.0 307.7 L 709.0 312.7 L 704.0 317.7 L 699.0 312.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=14999.00</title><path d="M 766.3 308.3 L 771.3 313.3 L 766.3 318.3 L 761.3 313.3 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=16542.00</title><path d="M 828.6 304.8 L 833.6 309.8 L 828.6 314.8 L 823.6 309.8 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=19156.00</title><path d="M 890.9 298.9 L 895.9 303.9 L 890.9 308.9 L 885.9 303.9 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=22042.00</title><path d="M 953.1 292.4 L 958.1 297.4 L 953.1 302.4 L 948.1 297.4 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=24557.00</title><path d="M 1015.4 286.7 L 1020.4 291.7 L 1015.4 296.7 L 1010.4 291.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=23935.00</title><path d="M 1077.7 288.1 L 1082.7 293.1 L 1077.7 298.1 L 1072.7 293.1 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=30637.00</title><path d="M 1140.0 273.1 L 1145.0 278.1 L 1140.0 283.1 L 1135.0 278.1 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<path d="M 704.0 306.7 L 766.3 306.4 L 828.6 308.4 L 890.9 295.1 L 953.1 279.8 L 1015.4 268.0 L 1077.7 262.5 L 1140.0 258.0" fill="none" stroke="#1f5fa8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>C++ clients=17933.00</title><circle cx="704.0" cy="306.7" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=18024.00</title><circle cx="766.3" cy="306.4" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=17172.00</title><circle cx="828.6" cy="308.4" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=23063.00</title><circle cx="890.9" cy="295.1" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=29875.00</title><circle cx="953.1" cy="279.8" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=35105.00</title><circle cx="1015.4" cy="268.0" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=37560.00</title><circle cx="1077.7" cy="262.5" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=39565.00</title><circle cx="1140.0" cy="258.0" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<path d="M 704.0 277.2 L 766.3 275.8 L 828.6 237.6 L 890.9 226.9 L 953.1 216.9 L 1015.4 206.0 L 1077.7 193.3 L 1140.0 171.8" fill="none" stroke="#d2691e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>Go clients=31028.00</title><rect x="699.8" y="273.0" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=31659.00</title><rect x="762.1" y="271.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=48611.00</title><rect x="824.4" y="233.4" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=53379.00</title><rect x="886.7" y="222.7" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=57808.00</title><rect x="948.9" y="212.7" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=62687.00</title><rect x="1011.2" y="201.8" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=68328.00</title><rect x="1073.5" y="189.1" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=77887.00</title><rect x="1135.8" y="167.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<text x="120.0" y="447.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#30363d">Workload: fanout (16 symbols)</text>
+<text x="62.0" y="471.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#1f2328">Throughput (ops/s)</text>
+<line x1="120.0" y1="710.0" x2="556.0" y2="710.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="714.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">0</text>
+<line x1="120.0" y1="665.0" x2="556.0" y2="665.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="669.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">200k</text>
+<line x1="120.0" y1="620.0" x2="556.0" y2="620.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="624.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">400k</text>
+<line x1="120.0" y1="575.0" x2="556.0" y2="575.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="579.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">600k</text>
+<line x1="120.0" y1="530.0" x2="556.0" y2="530.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="534.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">800k</text>
+<line x1="120.0" y1="485.0" x2="556.0" y2="485.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="112.0" y="489.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">1M</text>
+<line x1="120.0" y1="485.0" x2="120.0" y2="710.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="120.0" y1="710.0" x2="556.0" y2="710.0" stroke="#8c959f" stroke-width="1"/>
+<text x="120.0" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">1</text>
+<text x="182.3" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">2</text>
+<text x="244.6" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">3</text>
+<text x="306.9" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">4</text>
+<text x="369.1" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">5</text>
+<text x="431.4" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">6</text>
+<text x="493.7" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">7</text>
+<text x="556.0" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">8</text>
+<text x="338.0" y="746.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">clients</text>
+<path d="M 120.0 690.2 L 182.3 672.4 L 244.6 654.7 L 306.9 629.7 L 369.1 621.3 L 431.4 604.9 L 493.7 597.6 L 556.0 590.8" fill="none" stroke="#70757a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<g><title>No-op floor clients=88.1k</title><path d="M 120.0 685.2 L 125.0 690.2 L 120.0 695.2 L 115.0 690.2 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=167.1k</title><path d="M 182.3 667.4 L 187.3 672.4 L 182.3 677.4 L 177.3 672.4 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=245.7k</title><path d="M 244.6 649.7 L 249.6 654.7 L 244.6 659.7 L 239.6 654.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=356.8k</title><path d="M 306.9 624.7 L 311.9 629.7 L 306.9 634.7 L 301.9 629.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=394.4k</title><path d="M 369.1 616.3 L 374.1 621.3 L 369.1 626.3 L 364.1 621.3 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=467.2k</title><path d="M 431.4 599.9 L 436.4 604.9 L 431.4 609.9 L 426.4 604.9 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=499.4k</title><path d="M 493.7 592.6 L 498.7 597.6 L 493.7 602.6 L 488.7 597.6 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=529.8k</title><path d="M 556.0 585.8 L 561.0 590.8 L 556.0 595.8 L 551.0 590.8 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<path d="M 120.0 690.6 L 182.3 673.3 L 244.6 651.5 L 306.9 638.8 L 369.1 633.6 L 431.4 620.4 L 493.7 612.8 L 556.0 602.5" fill="none" stroke="#1f5fa8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>C++ clients=86.2k</title><circle cx="120.0" cy="690.6" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=163.1k</title><circle cx="182.3" cy="673.3" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=259.8k</title><circle cx="244.6" cy="651.5" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=316.5k</title><circle cx="306.9" cy="638.8" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=339.7k</title><circle cx="369.1" cy="633.6" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=398.0k</title><circle cx="431.4" cy="620.4" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=432.0k</title><circle cx="493.7" cy="612.8" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=477.8k</title><circle cx="556.0" cy="602.5" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<path d="M 120.0 699.9 L 182.3 692.8 L 244.6 683.7 L 306.9 675.4 L 369.1 669.4 L 431.4 663.9 L 493.7 660.1 L 556.0 657.8" fill="none" stroke="#d2691e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>Go clients=45.0k</title><rect x="115.8" y="695.7" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=76.5k</title><rect x="178.1" y="688.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=116.9k</title><rect x="240.4" y="679.5" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=153.9k</title><rect x="302.7" y="671.2" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=180.7k</title><rect x="364.9" y="665.2" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=205.1k</title><rect x="427.2" y="659.7" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=221.6k</title><rect x="489.5" y="655.9" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=232.1k</title><rect x="551.8" y="653.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<text x="646.0" y="471.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" fill="#1f2328">p99 latency (µs)</text>
+<line x1="704.0" y1="710.0" x2="1140.0" y2="710.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="714.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">0</text>
+<line x1="704.0" y1="665.0" x2="1140.0" y2="665.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="669.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">20</text>
+<line x1="704.0" y1="620.0" x2="1140.0" y2="620.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="624.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">40</text>
+<line x1="704.0" y1="575.0" x2="1140.0" y2="575.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="579.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">60</text>
+<line x1="704.0" y1="530.0" x2="1140.0" y2="530.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="534.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">80</text>
+<line x1="704.0" y1="485.0" x2="1140.0" y2="485.0" stroke="#e4e7eb" stroke-width="1"/>
+<text x="696.0" y="489.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#57606a">100</text>
+<line x1="704.0" y1="485.0" x2="704.0" y2="710.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="704.0" y1="710.0" x2="1140.0" y2="710.0" stroke="#8c959f" stroke-width="1"/>
+<text x="704.0" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">1</text>
+<text x="766.3" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">2</text>
+<text x="828.6" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">3</text>
+<text x="890.9" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">4</text>
+<text x="953.1" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">5</text>
+<text x="1015.4" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">6</text>
+<text x="1077.7" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">7</text>
+<text x="1140.0" y="728.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">8</text>
+<text x="922.0" y="746.0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#57606a">clients</text>
+<path d="M 704.0 675.7 L 766.3 676.3 L 828.6 672.8 L 890.9 666.9 L 953.1 660.4 L 1015.4 654.7 L 1077.7 656.1 L 1140.0 641.1" fill="none" stroke="#70757a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<g><title>No-op floor clients=15238.00</title><path d="M 704.0 670.7 L 709.0 675.7 L 704.0 680.7 L 699.0 675.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=14999.00</title><path d="M 766.3 671.3 L 771.3 676.3 L 766.3 681.3 L 761.3 676.3 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=16542.00</title><path d="M 828.6 667.8 L 833.6 672.8 L 828.6 677.8 L 823.6 672.8 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=19156.00</title><path d="M 890.9 661.9 L 895.9 666.9 L 890.9 671.9 L 885.9 666.9 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=22042.00</title><path d="M 953.1 655.4 L 958.1 660.4 L 953.1 665.4 L 948.1 660.4 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=24557.00</title><path d="M 1015.4 649.7 L 1020.4 654.7 L 1015.4 659.7 L 1010.4 654.7 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=23935.00</title><path d="M 1077.7 651.1 L 1082.7 656.1 L 1077.7 661.1 L 1072.7 656.1 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<g><title>No-op floor clients=30637.00</title><path d="M 1140.0 636.1 L 1145.0 641.1 L 1140.0 646.1 L 1135.0 641.1 Z" fill="#70757a" stroke="white" stroke-width="1"/></g>
+<path d="M 704.0 673.1 L 766.3 671.2 L 828.6 673.0 L 890.9 652.0 L 953.1 651.9 L 1015.4 636.5 L 1077.7 634.1 L 1140.0 630.4" fill="none" stroke="#1f5fa8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>C++ clients=16381.00</title><circle cx="704.0" cy="673.1" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=17262.00</title><circle cx="766.3" cy="671.2" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=16451.00</title><circle cx="828.6" cy="673.0" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=25769.00</title><circle cx="890.9" cy="652.0" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=25829.00</title><circle cx="953.1" cy="651.9" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=32682.00</title><circle cx="1015.4" cy="636.5" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=33754.00</title><circle cx="1077.7" cy="634.1" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<g><title>C++ clients=35356.00</title><circle cx="1140.0" cy="630.4" r="4.2" fill="#1f5fa8" stroke="white" stroke-width="1"/></g>
+<path d="M 704.0 630.9 L 766.3 607.8 L 828.6 600.8 L 890.9 588.6 L 953.1 585.4 L 1015.4 578.1 L 1077.7 557.2 L 1140.0 531.7" fill="none" stroke="#d2691e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g><title>Go clients=35137.00</title><rect x="699.8" y="626.7" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=45436.00</title><rect x="762.1" y="603.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=48532.00</title><rect x="824.4" y="596.6" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=53963.00</title><rect x="886.7" y="584.4" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=55374.00</title><rect x="948.9" y="581.2" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=58621.00</title><rect x="1011.2" y="573.9" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=67918.00</title><rect x="1073.5" y="553.0" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+<g><title>Go clients=79230.00</title><rect x="1135.8" y="527.5" width="8.4" height="8.4" fill="#d2691e" stroke="white" stroke-width="1"/></g>
+</svg>

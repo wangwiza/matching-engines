@@ -1,0 +1,47 @@
+{
+  "client_cpus": "8-11",
+  "clients": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "core_ops": 300000,
+  "core_trials": 5,
+  "cpu_model": "AMD Ryzen 5 3600 6-Core Processor",
+  "cpu_topology": "CPU CORE\n  0    0\n  1    1\n  2    2\n  3    3\n  4    4\n  5    5\n  6    0\n  7    1\n  8    2\n  9    3\n 10    4\n 11    5",
+  "driver_timeout_s": 120.0,
+  "engines": [
+    "cpp",
+    "go"
+  ],
+  "git_commit": "8c0175028e4f38d26e0baffdf3dd630e5ded65abce7bd242b5126d4cc01cbb2a",
+  "git_tracked_changes": "",
+  "go_max_procs": 8,
+  "go_version": "go version go1.27.5-X:nodwarf5 linux/amd64",
+  "kernel": "7.3.11-arch1-2",
+  "logical_cpus": 12,
+  "machine": "x86_64",
+  "noop_trials": 3,
+  "ops_per_client": 30000,
+  "python_version": "3.14.10",
+  "seed": 20261230,
+  "server_cpus": "0-7",
+  "symbols": {
+    "fanout": 16,
+    "hot": 1
+  },
+  "system": "Linux-7.3.11-arch1-2-x86_64-with-glibc2.44",
+  "timestamp_utc": "2026-12-30T16:15:53.189569+00:00",
+  "trials": 5,
+  "warmup_per_client": 2000,
+  "workloads": [
+    "hot",
+    "fanout"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "client_cpus": "8-11",
+  "clients": 2,
+  "elapsed_ns": 423328869,
+  "engine": "cpp",
+  "latency_ns": {
+    "max": 270172,
+    "mean": 13198.2,
+    "min": 10089,
+    "p50": 13385,
+    "p90": 14157,
+    "p99": 19046,
+    "p999": 27612
+  },
+  "ops_per_client": 30000,
+  "request_bytes": 32,
+  "response_bytes": 12,
+  "seed": 20261230,
+  "server_cpus": "0-7",
+  "status_counts": {
+    "CANCELLED": 2875,
+    "DUPLICATE_ID": 0,
+    "INVALID": 0,
+    "NOT_FOUND": 9233,
+    "NOT_OWNER": 0,
+    "OK": 47892
+  },
+  "symbols": 16,
+  "throughput_ops_s": 141733.778,
+  "total_ops": 60000,
+  "trace_digest": "fnv1a64:0x97636f3e002e451b",
+  "trial": 1,
+  "warmup_per_client": 2000,
+  "workload": "fanout"
+}

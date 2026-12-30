@@ -1,0 +1,13 @@
+{
+  "accepted_new_orders": 239651,
+  "core_cpu": "8",
+  "elapsed_ns": 72784197,
+  "engine": "go",
+  "ns_per_op": 242.614,
+  "ops_per_s": 4121773.852,
+  "seed": 20261230,
+  "symbols": 1,
+  "trace_ops": 300000,
+  "trial": 5,
+  "workload": "hot"
+}
